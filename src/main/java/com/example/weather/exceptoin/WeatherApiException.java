@@ -1,5 +1,6 @@
-package com.example.weather.exceptoin;
+// WeatherApiException.java
+package com.example.weather.exception;
 
-public class WeatherApiException {
-    
+public class WeatherApiException extends WeatherAppException {
+    public WeatherApiException(String message, Throwable cause) { super(message, cause); }
 }
