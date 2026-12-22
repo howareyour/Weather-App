@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="16" stylesheets="@style.css" xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.weather.controller.MainController">
+    <padding><Insets top="20" right="24" bottom="20" left="24"/></padding>
+
+    <VBox spacing="4">
+        <HBox spacing="10">
+            <TextField fx:id="searchField" promptText="Введите город..." HBox.hgrow="ALWAYS" styleClass="search-field"/>
+            <Button text="Найти" onAction="#onSearchButtonClick" style="-fx-background-radius: 12; -fx-padding: 8 18;"/>
+        </HBox>
+        <ListView fx:id="suggestionsList" visible="false" managed="false" prefHeight="130"/>
+    </VBox>
+
+    <VBox styleClass="card" spacing="12">
+        <HBox alignment="CENTER_LEFT" spacing="20">
+            <ImageView fx:id="currentIcon" fitWidth="90" fitHeight="90" preserveRatio="true"/>
+            <VBox>
+                <Label fx:id="cityLabel" text="Выберите город" styleClass="title-city"/>
+                <Label fx:id="tempLabel" text="--°C" styleClass="temp-main"/>
+                <Label fx:id="feelsLikeLabel" text="Ощущается как: --°C" styleClass="label-info"/>
+            </VBox>
+        </HBox>
+        <GridPane hgap="24" vgap="8">
+            <Label fx:id="minMaxLabel" text="Мин/Макс: -- / --" styleClass="label-info" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <Label fx:id="humidityLabel" text="Влажность: --%" styleClass="label-info" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+            <Label fx:id="pressureLabel" text="Давление: -- гПа" styleClass="label-info" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+            <Label fx:id="windLabel" text="Ветер: -- м/с" styleClass="label-info" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            <Label fx:id="cloudsLabel" text="Облачность: --%" styleClass="label-info" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+            <Label fx:id="precipLabel" text="Осадки: -- мм" styleClass="label-info" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        </GridPane>
+    </VBox>
+
+    <HBox fx:id="forecastContainer" spacing="12" VBox.vgrow="ALWAYS"/>
+</VBox>
