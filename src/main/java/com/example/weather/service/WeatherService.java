@@ -40,7 +40,7 @@ public class WeatherService {
                         ? node.get("local_names").get("ru").asText()
                         : node.get("name").asText();
                 result.add(new CitySuggestion(
-                        name, node.path("country").asText(""), node.path("state").asText(""),
+                        name, node.path("country").asText(), node.path("state").asText(),
                         node.get("lat").asDouble(), node.get("lon").asDouble()
                 ));
             }
