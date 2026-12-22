@@ -21,10 +21,7 @@ import javafx.util.Duration;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-import
-
-
-        java.time.format.DateTimeFormatter;
+import java.time.format.DateTimeFormatter;
 import java.util.List;
 
 public class MainController {
@@ -76,7 +73,7 @@ public class MainController {
         }
         log.info("Пользователь вводит текст поиска: '{}'", query);
         Task<List<CitySuggestion>> task = new Task<>() {
-            @id86240433 (@Override)
+            @Override
             protected List<CitySuggestion> call() throws Exception {
                 return weatherService.searchCities(query);
             }
@@ -98,7 +95,7 @@ public class MainController {
         String query = searchField.getText();
         log.info("Пользователь нажал кнопку 'Найти' для запроса: '{}'", query);
         Task<List<CitySuggestion>> task = new Task<>() {
-            @id86240433 (@Override)
+            @Override
             protected List<CitySuggestion> call() throws Exception {
                 return weatherService.searchCities(query);
             }
@@ -120,15 +117,11 @@ public class MainController {
 
     private void loadWeatherForCity(CitySuggestion city) {
         Task<Void> task = new Task<>() {
-            @id86240433 (@Override)
+            @Override
             protected Void call() throws Exception {
                 CurrentWeather current = weatherService.getCurrentWeather(city);
                 List<DailyForecast> forecast = weatherService.getFourDayForecast(city);
                 Platform.runLater(() -> {
-                    selected.name
-                    selected.name
-
-
                     updateCurrentUI(current);
                     updateForecastUI(forecast);
                 });

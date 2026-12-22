@@ -1,0 +1,15 @@
+com\example\weather\controller\MainController$1.class
+com\example\weather\Launcher.class
+com\example\weather\model\CitySuggestion.class
+com\example\weather\controller\MainController.class
+com\example\weather\controller\MainController$2.class
+com\example\weather\exception\WeatherApiException.class
+com\example\weather\exception\CityNotFoundException.class
+com\example\weather\service\WeatherService.class
+com\example\weather\model\DailyForecast.class
+com\example\weather\WeatherApp.class
+com\example\weather\model\CurrentWeather.class
+com\example\weather\repository\CityRepository.class
+com\example\weather\config\AppConfig.class
+com\example\weather\controller\MainController$3.class
+com\example\weather\exception\WeatherAppException.class

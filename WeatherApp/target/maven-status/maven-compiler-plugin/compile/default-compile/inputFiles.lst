@@ -1,0 +1,12 @@
+C:\Users\danil\.vscode\VUZdvizh\WeatherApp\src\main\java\com\example\weather\config\AppConfig.java
+C:\Users\danil\.vscode\VUZdvizh\WeatherApp\src\main\java\com\example\weather\controller\MainController.java
+C:\Users\danil\.vscode\VUZdvizh\WeatherApp\src\main\java\com\example\weather\exception\CityNotFoundException.java
+C:\Users\danil\.vscode\VUZdvizh\WeatherApp\src\main\java\com\example\weather\exception\WeatherApiException.java
+C:\Users\danil\.vscode\VUZdvizh\WeatherApp\src\main\java\com\example\weather\exception\WeatherAppException.java
+C:\Users\danil\.vscode\VUZdvizh\WeatherApp\src\main\java\com\example\weather\Launcher.java
+C:\Users\danil\.vscode\VUZdvizh\WeatherApp\src\main\java\com\example\weather\model\CitySuggestion.java
+C:\Users\danil\.vscode\VUZdvizh\WeatherApp\src\main\java\com\example\weather\model\CurrentWeather.java
+C:\Users\danil\.vscode\VUZdvizh\WeatherApp\src\main\java\com\example\weather\model\DailyForecast.java
+C:\Users\danil\.vscode\VUZdvizh\WeatherApp\src\main\java\com\example\weather\repository\CityRepository.java
+C:\Users\danil\.vscode\VUZdvizh\WeatherApp\src\main\java\com\example\weather\service\WeatherService.java
+C:\Users\danil\.vscode\VUZdvizh\WeatherApp\src\main\java\com\example\weather\WeatherApp.java
