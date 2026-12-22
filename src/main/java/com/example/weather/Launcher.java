@@ -1,5 +1,0 @@
-package com.example.weather;
-
-public class Launcher {
-    
-}
